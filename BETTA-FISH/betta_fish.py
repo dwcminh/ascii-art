@@ -1,4 +1,4 @@
-# ASCII Betta
+# ASCII Betta Fish
 # @dwcminh.ascii, 2026
 
 import sys
@@ -743,7 +743,7 @@ def frame(t, cols, rows, aspect):
     return char, col, info
 
 
-TITLE = "ASCII Betta"
+TITLE = "ASCII Betta Fish"
 CW, CH, FONT_PX = 7, 10, 11
 COLS, ROWS = 113, 103
 W, H = COLS * CW, ROWS * CH
@@ -847,7 +847,7 @@ def main():
                 COLOUR_CHANGE = not COLOUR_CHANGE
                 pygame.display.set_caption(f"{TITLE} · colours {'on' if COLOUR_CHANGE else 'off'}")
             if e.type == pygame.KEYDOWN and e.key == pygame.K_s:
-                pygame.image.save(screen, str(Path(__file__).with_name(f"betta_{int(time.time())}.png")))
+                pygame.image.save(screen, str(Path(__file__).with_name(f"betta_fish_{int(time.time())}.png")))
         dt = clock.tick(30) / 1000
         if not paused:
             t += min(dt, 1 / 15)
