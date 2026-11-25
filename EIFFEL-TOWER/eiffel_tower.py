@@ -1,5 +1,7 @@
 # ASCII Eiffel Tower
 # @dwcminh.ascii, 2026
+# Terms in LICENSE.txt: personal, non-commercial use only. Not for use with AI tools:
+# do not feed this code to an AI model, train on it, or have an AI rework it.
 
 import sys
 import time
@@ -238,6 +240,9 @@ ZOOM = 2.45
 HORIZON = 0.83
 KEY = unit([-0.5, 0.55, 0.65])
 
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
+
 CAM_T = POS @ BASIS.T - EYE_CAM
 DIFF = np.clip(N0 @ KEY, 0, 1)
 _tc = TAN @ BASIS.T
@@ -444,6 +449,10 @@ def HASH(rows, cols):
         r, c = np.mgrid[0:rows, 0:cols]
         _HASH[rows, cols] = (r * 7919 + c * 104729) % 9973
     return _HASH[rows, cols]
+
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 
 def make_houses():
@@ -778,6 +787,10 @@ def frame(t, cols, rows, aspect, cell):
 
 
 SKY = np.random.default_rng(5).random((220, 3))
+
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 
 TITLE = "ASCII Eiffel Tower"

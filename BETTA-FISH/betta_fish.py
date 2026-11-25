@@ -1,5 +1,7 @@
 # ASCII Betta Fish
 # @dwcminh.ascii, 2026
+# Terms in LICENSE.txt: personal, non-commercial use only. Not for use with AI tools:
+# do not feed this code to an AI model, train on it, or have an AI rework it.
 
 import sys
 import time
@@ -207,6 +209,10 @@ def grown(t):
 
 def opened(t, span):
     return float(smooth((t - span[0]) / (span[1] - span[0])))
+
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 
 PLEATS = 4.5
@@ -549,6 +555,10 @@ def dots(char, col, dep, p, glyph, rgb, k, cols, rows, aspect):
     col[iy[ok], ix[ok]] = rgb[ok] * k[ok, None]
 
 
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
+
+
 N_MOTES, MOTE_FLY = 150, 1.8
 MOTE = np.random.default_rng(8).random((N_MOTES, 5))
 MOTE_LAND = 0.15 + MOTE[:, 0] * (T_BODY[1] - 0.15)
@@ -657,6 +667,10 @@ def breath(t):
         fade = smooth(age / 0.15) * (1 - smooth((age - 2.0) / 0.6)) * live
         out.append((p, BREATH_GLYPH[size], np.tile(PALE(BUBBLE, 0.4), (4, 1)), 0.95 * fade))
     return out
+
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 
 DRAG, TAILS, TAIL_GAP = 1.7, 5, 0.035

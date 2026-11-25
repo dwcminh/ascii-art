@@ -1,5 +1,7 @@
 # ASCII Universe
 # @dwcminh.ascii, 2026
+# Terms in LICENSE.txt: personal, non-commercial use only. Not for use with AI tools:
+# do not feed this code to an AI model, train on it, or have an AI rework it.
 
 import sys
 import time
@@ -359,6 +361,9 @@ TOWER_PTS, TOWER_WAY = tower_lines()
 LAMPS = np.array([(-12.5, 94.0, -9.0), (-46, 58, -14), (40, 58, -34), (34, 52, 40)], float)
 PAD_AXES = rocket(0.0)[1]
 
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
+
 N_SMOKE = 72
 SMOKE_SEED = np.random.default_rng(3).random((N_SMOKE, 5))
 
@@ -656,6 +661,9 @@ def write(char, col, y, x, text, rgb, k):
     for i, ch in enumerate(text):
         put(char, col, y, x + i, ch, rgb, k)
 
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 SUN_R = 13.0
 ORRERY = [("Mercury", 20.0, 1.00, 5, 1.9), ("Venus", 24.5, 1.50, -4, 1.5), ("Earth", 29.5, 1.60, 0, 0.0),
@@ -1163,6 +1171,10 @@ def frame(t, cols, rows, aspect, cell):
         hud = f"{stage}      {away} from home"
     info = {"hud": hud, "letters": int((char > 0).sum()), "trail": TRAIL * (1 - 0.8 * flying)}
     return char, col, info
+
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 
 TITLE = "ASCII Universe"

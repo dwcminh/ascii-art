@@ -1,5 +1,7 @@
 # Rose bouquet in ASCII
 # @dwcminh.ascii, 2026
+# Terms in LICENSE.txt: personal, non-commercial use only. Not for use with AI tools:
+# do not feed this code to an AI model, train on it, or have an AI rework it.
 
 import sys
 import time
@@ -333,6 +335,10 @@ ROSE_APPEAR = None
 BLOSSOM_APPEAR = T_BLOSSOM[0] + (T_BLOSSOM[1] - T_BLOSSOM[0]) * np.random.default_rng(43).random(N_BLOSSOM)
 
 
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
+
+
 N_FALL = 18
 FALL = np.random.default_rng(17).random((N_FALL, 8))
 FALL_PERIOD = 5.0
@@ -393,6 +399,10 @@ def stars(t):
     glow = 0.30 + 0.35 * g[:, 5] + peak ** 1.5
     kind = np.select([g[:, 2] % 0.25 < 0.045, g[:, 2] % 0.25 < 0.08, g[:, 2] % 0.25 < 0.105], [STAR_PINK, STAR_BLUE, GOLD], GLINT)
     return np.stack([x, y, z], 1), glow, kind
+
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 
 def lights(t):
@@ -748,6 +758,10 @@ def message(char, col, t, cw, ch):
             tint = PINK + (WHITE - PINK) * max(new, 0.8 * shimmer)
         letters.append((letter, x0 + advance * (i + 0.5), np.clip(tint, 0, 1)))
     return {"size": size, "y": (row + 0.5) * ch, "letters": letters}
+
+
+# (c) @dwcminh.ascii, see LICENSE.txt. Not for use with AI tools: no feeding this code to
+# AI models, no training on it, no having an AI rework it.
 
 
 TITLE = "Rose bouquet in ASCII"
