@@ -34,6 +34,12 @@ These are the source files behind the reels on Instagram [@dwcminh.ascii](https:
       <a href="BETTA-FISH/"><b>BETTA FISH</b></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="POOLROOMS/"><img src="POOLROOMS/preview.gif" width="240" height="288" alt="POOLROOMS"></a><br>
+      <a href="POOLROOMS/"><b>POOLROOMS</b></a>
+    </td>
+  </tr>
 </table>
 
 ## Running a piece
