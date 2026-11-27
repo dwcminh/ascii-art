@@ -39,6 +39,14 @@ These are the source files behind the reels on Instagram [@dwcminh.ascii](https:
       <a href="POOLROOMS/"><img src="POOLROOMS/preview.gif" width="240" height="288" alt="POOLROOMS"></a><br>
       <a href="POOLROOMS/"><b>POOLROOMS</b></a>
     </td>
+    <td align="center" valign="top">
+      <a href="CAPYBARA/"><img src="CAPYBARA/preview.gif" width="240" height="288" alt="CAPYBARA"></a><br>
+      <a href="CAPYBARA/"><b>CAPYBARA</b></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="SNOW-GLOBE/"><img src="SNOW-GLOBE/preview.gif" width="240" height="288" alt="SNOW GLOBE"></a><br>
+      <a href="SNOW-GLOBE/"><b>SNOW GLOBE</b></a>
+    </td>
   </tr>
 </table>
 
