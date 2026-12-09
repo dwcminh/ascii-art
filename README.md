@@ -48,6 +48,12 @@ These are the source files behind the reels on Instagram [@dwcminh.ascii](https:
       <a href="SNOW-GLOBE/"><b>SNOW GLOBE</b></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="SYNCHRONICITY/"><img src="SYNCHRONICITY/preview.gif" width="240" height="288" alt="SYNCHRONICITY"></a><br>
+      <a href="SYNCHRONICITY/"><b>SYNCHRONICITY</b></a>
+    </td>
+  </tr>
 </table>
 
 ## Running a piece
